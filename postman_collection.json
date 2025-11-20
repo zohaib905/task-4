@@ -1,0 +1,13 @@
+{
+  "info": {
+    "name": "BookShelf API - Personal",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Book",
+      "request": {"method": "POST", "header": [], "body": {"mode":"raw","raw":"{\"title\":\"Dune\",\"author\":\"Frank Herbert\",\"genre\":\"SCI-FI\",\"pages\":412}"}, "url": {"raw":"{{baseUrl}}/books/"}}
+    },
+    {"name":"List Books", "request": {"method":"GET","url":{"raw":"{{baseUrl}}/books/"}}}
+  ]
+}
